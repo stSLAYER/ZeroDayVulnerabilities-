@@ -1,4 +1,4 @@
-# Proof of Concept — Unauthenticated SQL Injection in PowerHEDA v2.5.5.5
+# CVE-2026-117289 — Proof of Concept for Unauthenticated SQL Injection in PowerHEDA v2.5.5.5
 
 Reproduce only on a lab instance or a host you are authorised to test. Do not run these requests against third-party universities.
 

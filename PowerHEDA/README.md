@@ -1,4 +1,4 @@
-# Unauthenticated SQL Injection in PowerHEDA v2.5.5.5 (`GetFilterUniqueItems`)
+# CVE-2026-117289 — Unauthenticated SQL Injection in PowerHEDA v2.5.5.5 (`GetFilterUniqueItems`)
 
 > **Discovered by:** Imraan Khan (Lich-Sec)  
 > **Vendor:** IDSC Consulting Pty (Ltd)  
@@ -6,12 +6,13 @@
 > **Product:** PowerHEDA (Higher Education Data Analyser)  
 > **Version:** 2.5.5.5 (build path `PowerHEDA V255`)  
 > **Date Discovered:** 2026-09-02  
-> **CVE Status:** Submitted to MITRE — Pending Assignment  
+> **CVE:** CVE-2026-117289<br>
+> **CVE Status:** Assigned — CVE record pending publication<br>
 > **CWE:** CWE-89  
 > **Severity:** Critical (CVSS v3.1: 9.8 `AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`)  
 > **Tested On:** IIS / ASP.NET / Microsoft SQL Server
 
-This folder is the **stable public reference** for MITRE. Do not rename it after the CVE ID is assigned; update the CVE Status line instead.
+This folder is the **stable public reference** for CVE-2026-117289. The CVE record is pending publication by the assigning CNA.
 
 ---
 
@@ -87,7 +88,7 @@ A remote attacker who can reach the ASMX endpoint can run arbitrary SQL as the P
 | Date | Event |
 |------|--------|
 | 2026-09-02 | Vulnerability confirmed |
-| Pending | CVE assignment / public record |
+| 2026-12-31 | Public advisory updated with assigned ID CVE-2026-117289; CVE record publication pending |
 
 ---
 
